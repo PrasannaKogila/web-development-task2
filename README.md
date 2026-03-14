@@ -1,2 +1,16 @@
 # web-development-task2
-Responsive web development project with contact form and dynamic to-do list using HTML, CSS Grid, Flexbox, and JavaScript.
+# Responsive Web Development Project
+
+This project is created using HTML, CSS, and JavaScript.
+
+## Features
+- Responsive layout using Flexbox and CSS Grid
+- Contact form with validation
+- Dynamic To-Do List
+- Add, update, delete, and complete tasks
+- Works on laptop and mobile screens
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
