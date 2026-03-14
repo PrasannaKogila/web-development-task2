@@ -1,0 +1,117 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f4f6f9;
+}
+
+/* HEADING */
+
+.title{
+text-align:center;
+margin-top:30px;
+color:blue;
+font-size:36px;
+}
+
+/* HORIZONTAL LINE */
+
+.divider{
+width:60%;
+margin:10px auto 30px auto;
+border:1px solid gray;
+}
+
+/* PINK HIGHLIGHT AREA */
+
+.highlight{
+background:#ffe6f0;
+padding:30px 0;
+}
+
+/* GRID LAYOUT */
+
+.container{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+/* CARD */
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* FLEXBOX INPUT */
+
+.task-input{
+display:flex;
+gap:10px;
+}
+
+.task-input input{
+flex:1;
+}
+
+/* FORM */
+
+input,textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+/* BUTTON */
+
+button{
+background:#2563eb;
+color:white;
+border:none;
+padding:10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1d4ed8;
+}
+
+/* TASK LIST */
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#e5e7eb;
+padding:10px;
+margin:5px 0;
+border-radius:5px;
+}
+
+.completed{
+text-decoration:line-through;
+color:gray;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+.container{
+grid-template-columns:1fr;
+}
+
+}
